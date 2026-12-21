@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "toggle-sprint-display",
+	"version": "${version}",
+	"name": "Toggle Sprint Display",
+	"description": "Adds a display when you have your sprint toggled.",
+	"authors": ["Matthew"],
+	"contact": {
+		"homepage": "https://github.com/PeakDominance/ToggleSprintDisplay",
+		"email": "peakdominance1@gmail.com"
+	},
+	"license": "MIT",
+	"icon": "assets/toggle-sprint-display/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"me.peakdominance.ToggleSprintDisplay"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
